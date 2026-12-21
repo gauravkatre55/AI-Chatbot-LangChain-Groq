@@ -1,0 +1,7 @@
+llama-index
+llama-index-llms-groq
+groq
+python-dotenv
+streamlit
+langchain-groq
+langchain-community
