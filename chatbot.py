@@ -185,7 +185,7 @@ hr {
 
 with st.sidebar:
 
-    st.markdown("## 🤖 Gaurav AI")
+    st.markdown("## 🤖 Nexora AI")
 
     st.caption("Your Personal AI Assistant")
 
@@ -232,7 +232,7 @@ if 'chat_history' not in st.session_state:
 
 st.markdown("""
 <div class="main-title">
-    ✨ Gaurav AI Assistant
+    ✨ Nexora AI Assistant
 </div>
 
 <div class="subtitle">
@@ -247,10 +247,9 @@ if not st.session_state.chat_history:
 
     st.markdown("""
     <div class="welcome-card">
-        <h3>👋 Welcome to Gaurav AI!</h3>
+        <h3>👋 Welcome to Nexora AI!</h3>
         <p>
-        I'm your personal AI assistant. Ask me anything about
-        Python, Data Science, Machine Learning, SQL and Artificial Intelligence.
+        I'm your personal AI assistant. Ask me anything.
         </p>
         <p>
         💡 Let's learn, explore and build something amazing together!
@@ -314,7 +313,7 @@ LLM = ChatGroq(
 
 # ---------------- CHAT INPUT ----------------
 
-user_prompt = st.chat_input("Message Gaurav AI...")
+user_prompt = st.chat_input("Message Nexora AI...")
 
 if user_prompt:
 
@@ -332,7 +331,7 @@ if user_prompt:
     # Generate response
     with st.chat_message('assistant'):
 
-        with st.spinner("Gaurav AI is thinking..."):
+        with st.spinner("Nexora AI is thinking..."):
 
             try:
 
